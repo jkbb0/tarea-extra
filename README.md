@@ -1,33 +1,27 @@
-# Dodge the Creeps
+Dodge the Creeps + IA
+Prototipo del juego Dodge the Creeps de Godot Engine, modificado para integrar un modelo de lenguaje (IA) que genera comentarios dinámicos durante el juego.
+¿Qué hace la IA?
 
-This is a simple game where your character must move
-and avoid the enemies for as long as possible.
+Al iniciar el juego genera un mensaje épico de bienvenida
+Al perder genera un comentario sarcástico con tu puntaje
 
-This is a finished version of the game featured in the
-["Your first 2D game"](https://docs.godotengine.org/en/latest/getting_started/first_2d_game/index.html)
-tutorial in the documentation. For more details,
-consider following the tutorial in the documentation.
+Tecnologías usadas
 
-Language: GDScript
+Godot Engine 4
+Hugging Face Inference API — modelo katanemo/Arch-Router-1.5B
 
-Renderer: Compatibility
+Requisitos
 
-> [!NOTE]
->
-> There is a C# version available [here](https://github.com/godotengine/godot-demo-projects/tree/master/mono/dodge_the_creeps).
+Godot 4.x
+Conexión a internet
+Token gratuito de Hugging Face
 
-Check out this demo on the asset library: https://godotengine.org/asset-library/asset/2712
+Configuración
 
-## Screenshots
+Clona el repositorio y ábrelo en Godot
+En main.gd reemplaza la línea:
 
-![GIF from the documentation](https://docs.godotengine.org/en/latest/_images/dodge_preview.gif)
-
-![Screenshot](screenshots/dodge.png)
-
-## Copying
-
-`art/House In a Forest Loop.ogg` Copyright &copy; 2012 [HorrorPen](https://opengameart.org/users/horrorpen), [CC-BY 3.0: Attribution](https://creativecommons.org/licenses/by/3.0/). Source: https://opengameart.org/content/loop-house-in-a-forest
-
-Images are from "Abstract Platformer". Created in 2016 by kenney.nl, [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Source: https://www.kenney.nl/assets/abstract-platformer
-
-Font is "Xolonium". Copyright &copy; 2011-2016 Severin Meyer <sev.ch@web.de>, with Reserved Font Name Xolonium, SIL open font license version 1.1. Details are in `fonts/LICENSE.txt`.
+gdscriptvar api_token = "hf_TU_TOKEN_AQUI"
+con tu token personal de Hugging Face.
+Nota
+El modelo responde en inglés. Los mensajes aparecen en el HUD durante 5 segundos.
